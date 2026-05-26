@@ -1,0 +1,159 @@
+/* ==================== БАЗОВЫЕ СТИЛИ ==================== */
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    padding-top: 76px;
+    position: relative;
+}
+
+/* ==================== СЛАЙДЕР БАННЕРОВ ==================== */
+.banner-slide-1 {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    height: 440px;
+    border-radius: 8px;
+    padding: 80px;
+}
+
+.banner-slide-2 {
+    background: linear-gradient(135deg, #2c3e50 0%, #1a1a2e 100%);
+    height: 440px;
+    border-radius: 8px;
+    padding: 80px;
+}
+
+/* ==================== КАРТОЧКИ ==================== */
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+    background-color: #f8f9fa;
+}
+
+/* ==================== КНОПКИ ==================== */
+.btn-outline-danger:hover {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+.btn-danger:hover {
+    background-color: #bb2d3b;
+    border-color: #bb2d3b;
+}
+
+/* ==================== АНИМАЦИЯ ЗАГРУЗКИ КАРТОЧЕК ==================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* ==================== ПРОГРЕСС-БАРЫ ==================== */
+.progress {
+    background-color: #2a2c34;
+    border-radius: 10px;
+}
+
+.progress-bar {
+    border-radius: 10px;
+}
+
+/* ==================== МОДАЛЬНОЕ ОКНО ==================== */
+.modal-header.bg-danger {
+    background-color: #dc3545 !important;
+}
+
+/* ==================== ТОСТ УВЕДОМЛЕНИЕ ==================== */
+.toast-header.bg-success {
+    background-color: #198754 !important;
+}
+
+/* ==================== АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ ==================== */
+@media (max-width: 768px) {
+    body {
+        padding-top: 56px;
+    }
+    
+    .banner-slide-1,
+    .banner-slide-2 {
+        padding: 30px 20px !important;
+        height: 300px !important;
+    }
+    
+    .banner-slide-1 h1,
+    .banner-slide-2 h1 {
+        font-size: 20px !important;
+    }
+    
+    .banner-slide-1 .display-3,
+    .banner-slide-2 .display-3 {
+        font-size: 28px !important;
+    }
+}
+
+/* ==================== ПЛАНШЕТНАЯ АДАПТАЦИЯ ==================== */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .banner-slide-1,
+    .banner-slide-2 {
+        padding: 50px !important;
+    }
+    
+    .banner-slide-1 h1,
+    .banner-slide-2 h1 {
+        font-size: 32px !important;
+    }
+}
+
+/* ==================== ПОДВАЛ ==================== */
+footer a:hover {
+    color: #ffffff !important;
+    transition: color 0.15s ease;
+}
+
+footer .btn-danger {
+    background-color: #dc3545;
+    border: none;
+}
+
+footer .btn-danger:hover {
+    background-color: #bb2d3b;
+}
+
+/* ==================== ДОПОЛНИТЕЛЬНЫЕ УЛУЧШЕНИЯ ==================== */
+.navbar-brand img {
+    height: 32px;
+    width: auto;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-size: 50%;
+}
+
+.toast {
+    opacity: 1 !important;
+}

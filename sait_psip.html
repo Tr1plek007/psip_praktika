@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Well Fitness</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="sait_psip.css">
+</head>
+<body>
+
+    <input type="checkbox" id="modal-toggle" class="css-modal-checkbox">
+    <input type="checkbox" id="success-toggle" class="css-success-checkbox">
+
+    <input type="radio" name="banner-slider" id="slide-1" class="css-slide-radio" checked>
+    <input type="radio" name="banner-slider" id="slide-2" class="css-slide-radio">
+
+        <header class="header">
+        <div class="header-top">
+            <div class="container header-row">
+                <div class="top-left">
+                    <input type="checkbox" id="burger-toggle" class="css-burger-checkbox">
+                    <label for="burger-toggle" class="burger-menu-btn">
+                        <span class="burger-line"></span>
+                        <span class="burger-line"></span>
+                        <span class="burger-line"></span>
+                    </label>
+
+                    <a href="#" class="logo-link">
+                        <img src="images/logo.png" alt="Well Fitness" class="logo-img">
+                    </a>
+                    
+                    <div class="location-drop hide-on-mobile">
+                        <div class="location-current">
+                            <span class="location-text">Минск</span>
+                            <span class="arrow-down"></span>
+                        </div>
+                        <ul class="location-menu">
+                            <li><a href="#" class="location-item">Минск</a></li>
+                            <li><a href="#" class="location-item">Гродно</a></li>
+                            <li><a href="#" class="location-item">Брест</a></li>
+                            <li><a href="#" class="location-item">Гомель</a></li>
+                            <li><a href="#" class="location-item">Могилев</a></li>
+                            <li><a href="#" class="location-item">Витебск</a></li>
+                        </ul>
+                    </div>
+
+                    <nav class="mobile-navigation-drawer">
+                        <ul class="mobile-nav-list">
+                            <li><a href="#" class="mobile-nav-item">Бренды</a></li>
+                            <li><a href="#" class="mobile-nav-item">Сервис</a></li>
+                            <li><a href="#" class="mobile-nav-item">Услуги</a></li>
+                            <li><a href="#" class="mobile-nav-item">Поддержка</a></li>
+                            <li><a href="#" class="mobile-nav-item">О компании</a></li>
+                            <li><a href="#" class="mobile-nav-item">Блог</a></li>
+                            <li><a href="#" class="mobile-nav-item">Где купить</a></li>
+                            <li><a href="#" class="mobile-nav-item">Контакты</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                
+                <div class="top-right">
+                    <a href="#" class="top-nav-link hide-on-mobile">Для дилеров</a>
+                    <a href="#" class="btn-partner hide-on-mobile">Become a Partner</a>
+                    <div class="phone-block">
+                        <a href="tel:+375295459088" class="phone-link">+375 (29) 545-90-88</a>
+                        <span class="phone-region hide-on-mobile">МН</span>
+                        <span class="arrow-down-small hide-on-mobile"></span>
+                    </div>
+                    
+                    <label for="modal-toggle" class="btn-callback hide-on-mobile">Заказать звонок</label>
+                    <span class="top-divider hide-on-mobile"></span>
+                    
+                    <div class="mobile-header-actions">
+                        <button class="user-action-btn mobile-search-trigger" title="Поиск">🔍</button>
+                    </div>
+
+                    <div class="auth-block hide-on-mobile">
+                        <a href="#" class="auth-link">Войти</a>
+                        <img src="images/voiti.png" alt="Войти" class="auth-icon-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="header-middle hide-on-mobile">
+            <div class="container header-row">
+                <div class="middle-left">
+                    <button class="catalog-btn">
+                        <span class="catalog-grid-icon">
+                            <span class="dot d1"></span><span class="dot d2"></span><span class="dot d3"></span>
+                            <span class="dot d4"></span><span class="dot d5"></span><span class="dot d6"></span>
+                            <span class="dot d7"></span><span class="dot d8"></span><span class="dot d9"></span>
+                        </span>
+                        Каталог
+                    </button>
+                    
+                    <button class="search-icon-btn" title="Поиск"></button>
+                    
+                    <nav class="main-nav">
+                        <ul class="nav-list">
+                            <li><a href="#" class="nav-item">Бренды</a></li>
+                            <li><a href="#" class="nav-item">Сервис</a></li>
+                            <li><a href="#" class="nav-item">Услуги</a></li>
+                            <li><a href="#" class="nav-item">Поддержка</a></li>
+                            <li><a href="#" class="nav-item">О компании</a></li>
+                            <li><a href="#" class="nav-item">Блог</a></li>
+                            <li><a href="#" class="nav-item">Где купить</a></li>
+                            <li><a href="#" class="nav-item">Контакты</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="middle-right">
+                    <button class="user-action-btn" title="Сравнение">
+                        <img src="images/sravnenie.png" alt="Сравнение" class="action-icon-img">
+                    </button>
+                    <button class="user-action-btn" title="Избранное">
+                        <img src="images/serdce.png" alt="Избранное" class="action-icon-img">
+                    </button>
+                    <button class="user-action-btn" title="Корзина">
+                        <img src="images/izbrannoe.png" alt="Корзина" class="action-icon-img">
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="header-bottom hide-on-mobile">
+            <div class="container">
+                <div class="sub-nav-links">
+                    <div class="sub-nav-item">
+                        <a href="#">Для дома</a>
+                        <span class="arrow-down-gray"></span>
+                    </div>
+                    <div class="sub-nav-item">
+                        <a href="#">Для фитнес-клуба</a>
+                        <span class="arrow-down-gray"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="modal-overlay">
+        <label for="modal-toggle" class="modal-bg-close-trigger"></label>
+        <div class="modal-window">
+            <label for="modal-toggle" class="modal-close-btn">✕</label>
+            <div class="modal-body-form">
+                <h2 class="modal-title">Заявка на обратный звонок</h2>
+                <div class="form-group">
+                    <label class="input-label">Имя <span class="required-star">*</span></label>
+                    <input type="text" class="form-input" placeholder="Введите ваше имя" required>
+                </div>
+                <div class="form-group">
+                    <label class="input-label">Телефон <span class="required-star">*</span></label>
+                    <input type="tel" class="form-input" placeholder="+375 (29) 000-00-00" required>
+                </div>
+                <p class="form-privacy-text">
+                    Нажимая на кнопку, вы даете согласие на обработку персональных данных и соглашаетесь c <a href="#">политикой конфиденциальности</a>
+                </p>
+                <div class="submit-btn-container">
+                    <label for="success-toggle" class="form-submit-btn">Заказать звонок</label>
+                </div>
+            </div>
+            <div class="modal-body-success">
+                <div class="success-icon">✓</div>
+                <h2 class="modal-title">Заявка отправлена!</h2>
+                <p class="modal-subtitle">Спасибо за обращение. Мы перезвоним вам в ближайшее время.</p>
+                <div class="submit-btn-container">
+                    <label for="modal-toggle" class="form-submit-btn success-close-btn">Закрыть</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="slider-wrapper">
+                
+                <section class="main-banner slide-content-1" style="background-image: url('images/banner1.png');">
+                    <div class="banner-info">
+                        <span class="banner-tag">ZERO RUNNER</span>
+                        <h1 class="banner-heading">БЕГ С НУЛЕВОЙ<br>УДАРНОЙ<br>НАГРУЗКОЙ<br><span class="light-text">НА СУСТАВЫ</span></h1>
+                        <a href="#" class="banner-btn">Узнать больше</a>
+                    </div>
+                    <div class="banner-slider-controls">
+                        <label for="slide-2" class="slider-arrow arrow-left">
+                            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+                        </label>
+                        <label for="slide-2" class="slider-arrow arrow-right">
+                            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8-8-8z"/></svg>
+                        </label>
+                    </div>
+                </section>
+
+                <section class="main-banner slide-content-2" style="background-image: url('images/banner2.png');">
+                    <div class="banner-info">
+                        <h1 class="banner-heading banner-heading-slide2">
+                            <span class="light-text-tag">УНИКАЛЬНАЯ</span><br>
+                            <span class="bold-text-tag">КАРДИО-СИЛОВАЯ<br>ТРЕНИРОВКА</span><br>
+                            <span class="black-number">2 В 1</span>
+                        </h1>
+                        <a href="#" class="banner-btn btn-white-border">Узнать больше</a>
+                    </div>
+                    <div class="banner-slider-controls">
+                        <label for="slide-1" class="slider-arrow arrow-left">
+                            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+                        </label>
+                        <label for="slide-1" class="slider-arrow arrow-right">
+                            <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8-8-8z"/></svg>
+                        </label>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+       <section class="home-trainers">
+        <div class="container">
+            <h2 class="section-title">Тренажеры для дома</h2>
+            
+            <div class="trainers-grid-centered">
+                <div class="card-centered span-v-2 bg-dark-match">
+                    <span class="name-centered text-white-match">Беговые<br>дорожки</span>
+                    <img src="images/bd.png" alt="Беговые дорожки" class="img-centered">
+                </div>
+                
+                <div class="card-centered span-v-2 bg-gray-match">
+                    <span class="name-centered text-black-match">Эллиптические<br>тренажеры</span>
+                    <img src="images/et.png" alt="Эллиптические тренажеры" class="img-centered">
+                </div>
+                
+                <div class="card-centered span-v-1 bg-gray-match">
+                    <span class="name-centered text-black-match">Велотренажеры</span>
+                    <img src="images/vt.png" alt="Велотренажеры" class="img-centered">
+                </div>
+                
+                <div class="card-centered span-v-1 bg-gray-match">
+                    <span class="name-centered text-black-match">Горнолыжные<br>тренажеры</span>
+                    <img src="images/gn.png" alt="Горнолыжные тренажеры" class="img-centered">
+                </div>
+                
+                <div class="card-centered span-v-1 bg-gray-match">
+                    <span class="name-centered text-black-match">Силовые<br>тренажеры</span>
+                    <img src="images/st.png" alt="Силовые тренажеры" class="img-centered">
+                </div>
+                
+                <div class="card-centered span-v-1 bg-gray-match">
+                    <span class="name-centered text-black-match">Гребные<br>тренажеры</span>
+                    <img src="images/gt.png" alt="Гребные тренажеры" class="img-centered">
+                </div>
+                
+                <div class="card-centered row-3-fixed bg-gray-match">
+                    <span class="name-centered text-black-match">Батуты</span>
+                    <img src="images/b.png" alt="Батуты" class="img-centered">
+                </div>
+                
+                <div class="card-centered row-3-fixed bg-gray-match">
+                    <span class="name-centered text-black-match">Игровые<br>столы</span>
+                    <img src="images/ig.png" alt="Игровые столы" class="img-centered">
+                </div>
+                
+                <div class="card-centered row-3-fixed bg-gray-match">
+                    <span class="name-centered text-black-match">Массажные<br>кресла</span>
+                    <img src="images/m.png" alt="Массажные кресла" class="img-centered">
+                </div>
+                
+                <div class="card-centered row-3-fixed bg-gray-match">
+                    <span class="name-centered text-black-match">Фитнес<br>аксессуары</span>
+                    <img src="images/fa.png" alt="Фитнес аксессуары" class="img-centered">
+                </div>
+            </div>
+            
+            <div class="grid-footer">
+                <a href="#" class="btn-all-categories">Все категории</a>
+            </div>
+        </div>
+    </section>
+
+
+        <section class="commercial-trainers">
+        <div class="container">
+            
+            <h2 class="commercial-title">Для фитнес клубов</h2>
+            
+            <div class="commercial-grid">
+                <div class="comm-card card-wide style-dark-comm">
+                    <span class="comm-name">Профессиональные<br>кардиотренажеры</span>
+                    <img src="images/pk.png" alt="Профессиональные кардиотренажеры" class="comm-card-img">
+                </div>
+                
+                <div class="comm-card style-gray-comm">
+                    <span class="comm-name text-dark-comm">Грузоблочные<br>тренажеры</span>
+                    <img src="images/gt2.png" alt="Грузоблочные тренажеры" class="comm-card-img">
+                </div>
+                
+                <div class="comm-card style-gray-comm">
+                    <span class="comm-name text-dark-comm">Тренажеры<br>на свободных<br>весах</span>
+                    <img src="images/tsv.png" alt="Тренажеры на свободных весах" class="comm-card-img">
+                </div>
+                
+                <div class="comm-card style-gray-comm">
+                    <span class="comm-name text-dark-comm">Функциональный<br>тренинг</span>
+                    <img src="images/ft.png" alt="Функциональный тренинг" class="comm-card-img">
+                </div>
+                
+                <div class="comm-card style-gray-comm">
+                    <span class="comm-name text-dark-comm">Wellness,<br>СПА, Массаж</span>
+                    <img src="images/wm.png" alt="Wellness, СПА, Массаж" class="comm-card-img">
+                </div>
+                
+                <div class="comm-card style-gray-comm">
+                    <span class="comm-name text-dark-comm">Спортивная медицина<br>и реабилитация</span>
+                    <img src="images/smr.png" alt="Спортивная медицина и реабилитация" class="comm-card-img">
+                </div>
+                
+                <div class="comm-card style-gray-comm">
+                    <span class="comm-name text-dark-comm">Свободные<br>веса</span>
+                    <img src="images/sv.png" alt="Свободные веса" class="comm-card-img">
+                </div>
+            </div>
+            
+            <div class="comm-footer">
+                <a href="#" class="btn-comm-categories">Все категории</a>
+            </div>
+
+        </div>
+    </section>
+    <section class="products-carousel-section">
+        <div class="container carousel-outer-wrapper">
+            
+            <input type="radio" name="prod-scroll" id="p-page-1" class="css-carousel-radio" checked>
+            <input type="radio" name="prod-scroll" id="p-page-2" class="css-carousel-radio">
+            <input type="radio" name="prod-scroll" id="p-page-3" class="css-carousel-radio">
+
+            <div class="products-tabs-nav">
+                <span class="tab-item active">Акция</span>
+                <span class="tab-item">Новинки</span>
+                <span class="tab-item">Мы рекомендуем</span>
+            </div>
+
+            <div class="carousel-side-navigation">
+                <label for="p-page-1" class="carousel-side-arrow arrow-pos-left arrow-page-2-only" title="Назад">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+                </label>
+                <label for="p-page-2" class="carousel-side-arrow arrow-pos-left arrow-page-3-only" title="Назад">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+                </label>
+
+                <label for="p-page-2" class="carousel-side-arrow arrow-pos-right arrow-page-1-only" title="Вперед">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8-8-8z"/></svg>
+                </label>
+                <label for="p-page-3" class="carousel-side-arrow arrow-pos-right arrow-page-2-only" title="Вперед">
+                    <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8-8-8z"/></svg>
+                </label>
+            </div>
+            
+            <div class="carousel-viewport">
+                <div class="products-grid-carousel">
+                    
+                    <div class="product-card-item">
+                        <div class="card-top-badges">
+                            <span class="badge-round badge-discount">%</span>
+                            <span class="badge-round badge-like"><img src="images/laik.png" alt="Лайк" class="badge-like-img"></span>
+                            <span class="badge-round badge-new">NEW</span>
+                            <div class="card-quick-actions">
+                                <img src="images/sravnenie.png" alt="Сравнение" class="card-icon-sravnenie">
+                                <img src="images/serdce.png" alt="Избранное" class="card-icon-serdce">
+                            </div>
+                        </div>
+                        <div class="card-img-wrap"><img src="images/k1.png" alt="Товар" class="p-img"></div>
+                        <div class="card-status status-instock">В наличии ••• <span>Есть в шоу-руме</span></div>
+                        <h3 class="card-p-title">Беговая дорожка CardioPower S35 Premium</h3>
+                        <div class="card-rating">Рейтинг <span class="stars">★★★★★</span></div>
+                        <div class="card-footer-price">
+                            <div class="price-block"><span class="current-price">1 134 900 ₽</span><span class="old-price">1 254 900 ₽</span></div>
+                            <button class="btn-p-buy"><img src="images/izbrannoe.png" alt="Корзина" class="btn-cart-icon">Купить</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card-item">
+                        <div class="card-top-badges">
+                            <span class="badge-round badge-discount">%</span>
+                            <span class="badge-round badge-like"><img src="images/laik.png" alt="Лайк" class="badge-like-img"></span>
+                            <span class="badge-round badge-new">NEW</span>
+                            <div class="card-quick-actions">
+                                <img src="images/sravnenie.png" alt="Сравнение" class="card-icon-sravnenie">
+                                <img src="images/serdce.png" alt="Избранное" class="card-icon-serdce">
+                            </div>
+                        </div>
+                        <div class="card-img-wrap"><img src="images/k2.png" alt="Товар" class="p-img"></div>
+                        <div class="card-status status-instock">В наличии ••• <span>Есть в шоу-руме</span></div>
+                        <h3 class="card-p-title">Велотренажер CardioPower T20 Plus Pro</h3>
+                        <div class="card-rating">Рейтинг <span class="stars">★★★★★</span></div>
+                        <div class="card-footer-price">
+                            <div class="price-block"><span class="current-price">34 900 ₽</span><span class="old-price">39 000 ₽</span></div>
+                            <button class="btn-p-buy"><img src="images/izbrannoe.png" alt="Корзина" class="btn-cart-icon">Купить</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card-item">
+                        <div class="card-top-badges">
+                            <span class="badge-round badge-discount">%</span>
+                            <span class="badge-round badge-like"><img src="images/laik.png" alt="Лайк" class="badge-like-img"></span>
+                            <span class="badge-round badge-new">NEW</span>
+                            <div class="card-quick-actions">
+                                <img src="images/sravnenie.png" alt="Сравнение" class="card-icon-sravnenie">
+                                <img src="images/serdce.png" alt="Избранное" class="card-icon-serdce">
+                            </div>
+                        </div>
+                        <div class="card-img-wrap"><img src="images/k3.png" alt="Товар" class="p-img"></div>
+                        <div class="card-status status-outstock">Нет в наличии ○○○</div>
+                        <h3 class="card-p-title">Беговая дорожка CardioPower T20 Ultra</h3>
+                        <div class="card-rating">Рейтинг <span class="stars">★★★★★</span></div>
+                        <div class="card-footer-price">
+                            <div class="price-block"><span class="current-price">112 500 ₽</span><span class="old-price">129 000 ₽</span></div>
+                            <button class="btn-p-buy"><img src="images/izbrannoe.png" alt="Корзина" class="btn-cart-icon">Купить</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card-item">
+                        <div class="card-top-badges">
+                            <span class="badge-round badge-discount">%</span>
+                            <span class="badge-round badge-like"><img src="images/laik.png" alt="Лайк" class="badge-like-img"></span>
+                            <span class="badge-round badge-new">NEW</span>
+                            <div class="card-quick-actions">
+                                <img src="images/sravnenie.png" alt="Сравнение" class="card-icon-sravnenie">
+                                <img src="images/serdce.png" alt="Избранное" class="card-icon-serdce">
+                            </div>
+                        </div>
+                        <div class="card-img-wrap"><img src="images/k4.png" alt="Товар" class="p-img"></div>
+                        <div class="card-status status-lowstock">Осталось мало ••○ <span>Есть в шоу-руме</span></div>
+                        <h3 class="card-p-title">Беговая дорожка CardioPower S35 Lite</h3>
+                        <div class="card-rating">Рейтинг <span class="stars">★★★★★</span></div>
+                        <div class="card-footer-price">
+                            <div class="price-block"><span class="current-price">94 900 ₽</span><span class="old-price">105 000 ₽</span></div>
+                            <button class="btn-p-buy"><img src="images/izbrannoe.png" alt="Корзина" class="btn-cart-icon">Купить</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card-item">
+                        <div class="card-top-badges">
+                            <span class="badge-round badge-discount">%</span>
+                            <span class="badge-round badge-like"><img src="images/laik.png" alt="Лайк" class="badge-like-img"></span>
+                            <span class="badge-round badge-new">NEW</span>
+                            <div class="card-quick-actions">
+                                <img src="images/sravnenie.png" alt="Сравнение" class="card-icon-sravnenie">
+                                <img src="images/serdce.png" alt="Избранное" class="card-icon-serdce">
+                            </div>
+                        </div>
+                        <div class="card-img-wrap"><img src="images/k5.png" alt="Товар" class="p-img"></div>
+                        <div class="card-status status-coming">Скоро ожидается</div>
+                        <h3 class="card-p-title">Беговая дорожка CardioPower S35 Touch</h3>
+                        <div class="card-rating">Рейтинг <span class="stars">★★★★★</span></div>
+                        <div class="card-footer-price">
+                            <div class="price-block"><span class="current-price">184 900 ₽</span><span class="old-price">199 000 ₽</span></div>
+                            <button class="btn-p-buy btn-disabled"><img src="images/izbrannoe.png" alt="Корзина" class="btn-cart-icon">Купить</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card-item">
+                        <div class="card-top-badges">
+                            <span class="badge-round badge-discount">%</span>
+                            <span class="badge-round badge-like"><img src="images/laik.png" alt="Лайк" class="badge-like-img"></span>
+                            <div class="card-quick-actions">
+                                <img src="images/sravnenie.png" alt="Сравнение" class="card-icon-sravnenie">
+                                <img src="images/serdce.png" alt="Избранное" class="card-icon-serdce">
+                            </div>
+                        </div>
+                        <div class="card-img-wrap"><img src="images/k1.png" alt="Товар" class="p-img"></div>
+                        <div class="card-status status-instock">В наличии ••• <span>Есть в шоу-руме</span></div>
+                        <h3 class="card-p-title">Эллиптический тренажер CardioPower E45</h3>
+                        <div class="card-rating">Рейтинг <span class="stars">★★★★★</span></div>
+                        <div class="card-footer-price">
+                            <div class="price-block"><span class="current-price">89 900 ₽</span><span class="old-price">99 900 ₽</span></div>
+                            <button class="btn-p-buy"><img src="images/izbrannoe.png" alt="Корзина" class="btn-cart-icon">Купить</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card-item">
+                        <div class="card-top-badges">
+                            <span class="badge-round badge-discount">%</span>
+                            <span class="badge-round badge-like"><img src="images/laik.png" alt="Лайк" class="badge-like-img"></span>
+                            <span class="badge-round badge-new">NEW</span>
+                            <div class="card-quick-actions">
+                                <img src="images/sravnenie.png" alt="Сравнение" class="card-icon-sravnenie">
+                                <img src="images/serdce.png" alt="Избранное" class="card-icon-serdce">
+                            </div>
+                        </div>
+                        <div class="card-img-wrap"><img src="images/k2.png" alt="Товар" class="p-img"></div>
+                        <div class="card-status status-instock">В наличии •••</div>
+                        <h3 class="card-p-title">Спин-байк СardioPower Pro Race</h3>
+                        <div class="card-rating">Рейтинг <span class="stars">★★★★★</span></div>
+                        <div class="card-footer-price">
+                            <div class="price-block"><span class="current-price">64 900 ₽</span><span class="old-price">72 000 ₽</span></div>
+                            <button class="btn-p-buy"><img src="images/izbrannoe.png" alt="Корзина" class="btn-cart-icon">Купить</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card-item">
+                        <div class="card-top-badges">
+                            <span class="badge-round badge-discount">%</span>
+                            <span class="badge-round badge-like"><img src="images/laik.png" alt="Лайк" class="badge-like-img"></span>
+                        <div class="card-quick-actions">
+                            <img src="images/sravnenie.png" alt="Сравнение" class="card-icon-sravnenie">
+                            <img src="images/serdce.png" alt="Избранное" class="card-icon-serdce">
+                        </div>
+                    </div>
+                    <div class="card-img-wrap"><img src="images/k3.png" alt="Товар" class="p-img"></div>
+                    <div class="card-status status-instock">В наличии •••</div>
+                    <h3 class="card-p-title">Гребной тренажер CardioPower RW200</h3>
+                    <div class="card-rating">Рейтинг <span class="stars">★★★★★</span></div>
+                    <div class="card-footer-price">
+                        <div class="price-block"><span class="current-price">49 500 ₽</span><span class="old-price">56 000 ₽</span></div>
+                        <button class="btn-p-buy"><img src="images/izbrannoe.png" alt="Корзина" class="btn-cart-icon">Купить</button>
+                    </div>
+                </div>
+
+                <div class="product-card-item">
+                    <div class="card-top-badges">
+                        <span class="badge-round badge-discount">%</span>
+                        <span class="badge-round badge-like"><img src="images/laik.png" alt="Лайк" class="badge-like-img"></span>
+                        <span class="badge-round badge-new">NEW</span>
+                        <div class="card-quick-actions">
+                            <img src="images/sravnenie.png" alt="Сравнение" class="card-icon-sravnenie">
+                            <img src="images/serdce.png" alt="Избранное" class="card-icon-serdce">
+                        </div>
+                    </div>
+                    <div class="card-img-wrap"><img src="images/k4.png" alt="Товар" class="p-img"></div>
+                    <div class="card-status status-instock">В наличии ••• <span>Есть в шоу-руме</span></div>
+                    <h3 class="card-p-title">Инверсионный стол CardioPower IT10</h3>
+                    <div class="card-rating">Рейтинг <span class="stars">★★★★★</span></div>
+                    <div class="card-footer-price">
+                        <div class="price-block"><span class="current-price">19 900 ₽</span><span class="old-price">24 500 ₽</span></div>
+                        <button class="btn-p-buy"><img src="images/izbrannoe.png" alt="Корзина" class="btn-cart-icon">Купить</button>
+                    </div>
+                </div>
+
+                <div class="product-card-item">
+                    <div class="card-top-badges">
+                        <span class="badge-round badge-discount">%</span>
+                        <span class="badge-round badge-like"><img src="images/laik.png" alt="Лайк" class="badge-like-img"></span>
+                        <div class="card-quick-actions">
+                            <img src="images/sravnenie.png" alt="Сравнение" class="card-icon-sravnenie">
+                            <img src="images/serdce.png" alt="Избранное" class="card-icon-serdce">
+                        </div>
+                    </div>
+                    <div class="card-img-wrap"><img src="images/k5.png" alt="Товар" class="p-img"></div>
+                    <div class="card-status status-instock">В наличии •••</div>
+                    <h3 class="card-p-title">Силовая станция CardioPower MultiGym</h3>
+                    <div class="card-rating">Рейтинг <span class="stars">★★★★★</span></div>
+                    <div class="card-footer-price">
+                        <div class="price-block"><span class="current-price">145 000 ₽</span><span class="old-price">169 000 ₽</span></div>
+                        <button class="btn-p-buy"><img src="images/izbrannoe.png" alt="Корзина" class="btn-cart-icon">Купить</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="carousel-footer-btn">
+            <a href="#" class="btn-all-promo">Все товары по акции</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="promo-banners-section">
+    <div class="container">
+        
+        <h2 class="promo-section-title">Идеи и подборки</h2>
+        
+        <div class="promo-banners-grid">
+            <a href="#" class="promo-banner-card">
+                <img src="images/b12.png" alt="Лучшие тренажеры для жиросжигания" class="promo-img-file">
+            </a>
+            
+            <a href="#" class="promo-banner-card">
+                <img src="images/b22.png" alt="Кардио-силовая тренировка 2 в 1" class="promo-img-file">
+            </a>
+            
+            <a href="#" class="promo-banner-card">
+                <img src="images/b23.png" alt="Беговая дорожка для подготовки к марафону" class="promo-img-file">
+            </a>
+        </div>
+        
+        <div class="promo-footer-btn-wrap">
+            <a href="#" class="btn-all-promo-banners">Полная подборка</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="popular-brands-section">
+    <div class="container">
+        
+        <h2 class="brands-section-title">Популярные бренды</h2>
+        
+        <div class="brands-tabs-nav">
+            <span class="brand-tab active">Беговые дорожки</span>
+            <span class="brand-tab">Эллиптические тренажеры</span>
+            <span class="brand-tab">Велотренажеры</span>
+            <span class="brand-tab">Силовые тренажеры</span>
+            <span class="brand-tab">Батуты</span>
+            <span class="brand-tab">Игровые столы</span>
+        </div>
+        
+        <div class="brands-grid-container">
+            <div class="brand-grid-cell"><img src="images/pb1.png" alt="BOWFLEX" class="brand-logo-img"></div>
+            <div class="brand-grid-cell"><img src="images/pb2.png" alt="BOXING BAR" class="brand-logo-img"></div>
+            <div class="brand-grid-cell"><img src="images/pb3.png" alt="CARDIO POWER" class="brand-logo-img"></div>
+            <div class="brand-grid-cell"><img src="images/pb4.png" alt="CARDIO POWER PRO" class="brand-logo-img"></div>
+            <div class="brand-grid-cell"><img src="images/pb5.png" alt="DOUBLE FISH" class="brand-logo-img"></div>
+            
+            <div class="brand-grid-cell"><img src="images/pb6.png" alt="ECLIPSE" class="brand-logo-img"></div>
+            <div class="brand-grid-cell"><img src="images/pb7.png" alt="GYM80" class="brand-logo-img"></div>
+            <div class="brand-grid-cell"><img src="images/pb8.png" alt="HYFIT" class="brand-logo-img"></div>
+            <div class="brand-grid-cell"><img src="images/pb9.png" alt="KERNEL" class="brand-logo-img"></div>
+            <div class="brand-grid-cell"><img src="images/pb10.png" alt="MÉRIDIEN" class="brand-logo-img"></div>
+            
+            <div class="brand-grid-cell"><img src="images/pb11.png" alt="NAUTILUS" class="brand-logo-img"></div>
+            <div class="brand-grid-cell"><img src="images/pb12.png" alt="OCTANE FITNESS" class="brand-logo-img"></div>
+            <div class="brand-grid-cell"><img src="images/pb13.png" alt="OPTIMA FITNESS" class="brand-logo-img"></div>
+            <div class="brand-grid-cell"><img src="images/pb14.png" alt="ORIGINAL FITNESS" class="brand-logo-img"></div>
+            <div class="brand-grid-cell"><img src="images/pb15.png" alt="PRO SKI-SIMULATOR" class="brand-logo-img"></div>
+        </div>
+        
+        <div class="brands-footer-btn-wrap">
+            <a href="#" class="btn-all-brands">Все бренды</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="benefits-interactive-section">
+    <div class="container benefit-row-container">
+        <div class="benefits-grid-flow">
+            
+            <div class="benefit-service-card">
+                <div class="benefit-icon-area">
+                    <span class="css-benefit-icon icon-buyer-help"></span>
+                </div>
+                <h3 class="benefit-card-title">Помощь покупателю</h3>
+                <p class="benefit-card-desc">Узнайте как приобрести товар, способы доставки и оплаты, а также условия гарантии.</p>
+                <a href="#" class="benefit-card-link">Подробнее <span class="lbl-arrow">→</span></a>
+            </div>
+            
+            <div class="benefit-service-card">
+                <div class="benefit-icon-area">
+                    <span class="css-benefit-icon icon-service-request"></span>
+                </div>
+                <h3 class="benefit-card-title">Заявка на сервис</h3>
+                <p class="benefit-card-desc">Оставьте заявку на проведение гарантийного и постгарантийного ремонта.</p>
+                <a href="#" class="benefit-card-link">Оставить заявку <span class="lbl-arrow">→</span></a>
+            </div>
+            
+            <div class="benefit-service-card card-with-phone-bg">
+                <div class="benefit-icon-area">
+                    <span class="css-benefit-icon icon-b2b-cabinet"></span>
+                </div>
+                <h3 class="benefit-card-title">Личный кабинет партнера B2B</h3>
+                <p class="benefit-card-desc">Личный кабинет дилера с доступом к информационным материалам</p>
+                <a href="#" class="benefit-card-link">Стать партнером <span class="lbl-arrow">→</span></a>
+                <div class="hover-phone-hand-mock"></div>
+            </div>
+            
+            <div class="benefit-service-card">
+                <div class="benefit-icon-area">
+                    <span class="css-benefit-icon icon-showroom-hall"></span>
+                </div>
+                <h3 class="benefit-card-title">Выставочный зал</h3>
+                <p class="benefit-card-desc">Оставьте заявку на посещение шоу-рума в Минске.</p>
+                <a href="#" class="benefit-card-link">Записаться <span class="lbl-arrow">→</span></a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="about-company-section">
+    <div class="container about-row-container">
+        
+        <div class="about-content-left">
+            <span class="about-tag">О компании</span>
+            
+            <h2 class="about-heading">
+                Надежный партнер с 2005 года для сотен компаний <span class="accent-text-bel">по всей Беларуси.</span>
+            </h2>
+            
+            <p class="about-paragraph">
+                Well Fitness — один из самых крупных импортеров фитнес-оборудования, эксклюзивно представляет на белорусском рынке ведущих мировых производителей: Sole Fitness, Optima Fitness, Halley, Marcy, SKI Simulator и др.
+            </p>
+            
+            <p class="about-paragraph text-spacing">
+                Мы предлагаем широкий спектр самой современной и качественной продукции как для домашнего, так и для коммерческого фитнеса.
+            </p>
+            
+            <div class="about-btn-wrap">
+                <a href="#" class="btn-about-more">Подробнее о компании</a>
+            </div>
+        </div>
+        
+        <div class="about-map-right">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d75112.09497689163!2d27.46788222557259!3d53.9010570671266!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46dbcfd35b1e6ad3%3A0xb61b853ddb570d9!2z0JzQuNC90YHQug!5e0!3m2!1sru!2sby!4v1700000000000!5m2!1sru!2sby" 
+                class="google-maps-frame"
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+    </div>
+</section>
+
+<section class="partner-banner-section">
+    <div class="container partner-row-container">
+        
+        <div class="partner-graphic-left">
+            <img src="images/b31.png" alt="Стать партнером" class="partner-main-img">
+        </div>
+        
+        <div class="partner-content-right">
+            <h2 class="partner-heading">
+                Станьте нашим партнером <span class="accent-red-text">и получите возможность</span> представлять нашу продукцию в вашем регионе.
+            </h2>
+            
+            <div class="partner-btn-wrap">
+                <a href="#" class="btn-partner-action">Стать партнером</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="news-carousel-section">
+    <div class="container news-outer-wrapper">
+        
+        <input type="radio" name="news-scroll" id="n-page-1" class="css-news-radio" checked>
+        <input type="radio" name="news-scroll" id="n-page-2" class="css-news-radio">
+        <input type="radio" name="news-scroll" id="n-page-3" class="css-news-radio">
+
+        <h2 class="news-section-title">Новости и блог</h2>
+        
+        <div class="news-side-navigation">
+            <label for="n-page-1" class="news-side-arrow news-arrow-pos-left arrow-n-page-2-only" title="Назад">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+            </label>
+            <label for="n-page-2" class="news-side-arrow news-arrow-pos-left arrow-n-page-3-only" title="Назад">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
+            </label>
+
+            <label for="n-page-2" class="news-side-arrow news-arrow-pos-right arrow-n-page-1-only" title="Вперед">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8-8-8z"/></svg>
+            </label>
+            <label for="n-page-3" class="news-side-arrow news-arrow-pos-right arrow-n-page-2-only" title="Вперед">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8-8-8z"/></svg>
+            </label>
+        </div>
+        
+        <div class="news-viewport">
+            <div class="news-grid-carousel">
+                
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n1.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n2.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n3.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n4.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n1.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n2.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n3.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n4.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n1.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n2.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n3.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n4.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n1.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n2.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+                <div class="news-card-item">
+                    <div class="news-img-wrap"><img src="images/n3.png" alt="Новость" class="n-img"></div>
+                    <h3 class="news-card-title">В продажу поступили тренажеры Nautilus</h3>
+                    <p class="news-card-excerpt">Представляем тренажеры Nautilus 626 серии.</p>
+                    <span class="news-date">2021.07.18</span>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="news-footer-btn-wrap">
+            <a href="#" class="btn-all-news">Все новости</a>
+        </div>
+
+    </div>
+</section>
+
+<footer class="main-footer">
+    <div class="container">
+        
+        <div class="footer-top-grid">
+            
+            <div class="footer-nav-col">
+                <h4 class="footer-col-title">Каталог</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#">Для дома</a></li>
+                    <li><a href="#">Для фитнес клубов</a></li>
+                    <li><a href="#">Акции</a></li>
+                    <li><a href="#">Идеи и подборки</a></li>
+                    <li><a href="#">Новинки</a></li>
+                    <li><a href="#" class="bold-link">Наши бренды</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-nav-col">
+                <h4 class="footer-col-title">Поддержка</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#">Доставка и оплата</a></li>
+                    <li><a href="#">Условия возврата</a></li>
+                    <li><a href="#">Сервисная заявка</a></li>
+                    <li><a href="#">Обслуживание фитнес клубов</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Инструкции</a></li>
+                    <li><a href="#">Гарантия</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-nav-col">
+                <h4 class="footer-col-title">Услуги</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#">3D проект</a></li>
+                    <li><a href="#">Консалтинг</a></li>
+                    <li><a href="#">Бизнес планирование</a></li>
+                    <li><a href="#">Лизинг</a></li>
+                    <li><a href="#">Trade-In</a></li>
+                    <li><a href="#">В рассрочку</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-nav-col">
+                <h4 class="footer-col-title">О компании</h4>
+                <ul class="footer-links-list">
+                    <li><a href="#">О нас</a></li>
+                    <li><a href="#">Наша миссия</a></li>
+                    <li><a href="#">Наша команда</a></li>
+                    <li><a href="#">Наши проекты</a></li>
+                    <li><a href="#">Новости</a></li>
+                    <li><a href="#">Блог</a></li>
+                    <li><a href="#">Где купить</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contacts-col">
+                <div class="footer-subscribe-form">
+                    <input type="email" placeholder="Подписаться на рассылку" class="subscribe-input">
+                    <button class="subscribe-submit-btn">
+                        <svg viewBox="0 0 24 24" width="14" height="14"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" fill="#ffffff"/></svg>
+                    </button>
+                </div>
+
+                <div class="footer-phones-block">
+                    <p class="footer-phone-row">+375 (29) 111-11-11 <span>для Беларуси</span></p>
+                    <p class="footer-phone-row">+375 (29) 545-90-88 <span>для Гродно</span></p>
+                    <label for="modal-toggle" class="footer-callback-link">Заказать звонок</label>
+                </div>
+
+                <div class="footer-emails-block">
+                    <a href="mailto:wellfitness@wellfit.ru" class="footer-email-link">wellfitness@wellfit.ru</a>
+                    <a href="#" class="footer-write-us">Написать</a>
+                </div>
+
+                <div class="footer-legal-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Публичная оферта</a>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="footer-divider-line">
+
+        <div class="footer-bottom-row">
+            
+            <div class="footer-bot-left-logo">
+                <img src="images/logo.png" alt="Well Fitness" class="footer-logo-img">
+                <p class="footer-copyright-text">© WellFitness, 2007. Все права защищены.</p>
+            </div>
+
+            <div class="footer-socials-wrap">
+                <a href="#" class="social-circle-ico" title="YouTube">
+                    <img src="images/yt.png" alt="YouTube" class="footer-social-img">
+                </a>
+                <a href="#" class="social-circle-ico" title="Instagram">
+                    <img src="images/inst.png" alt="Instagram" class="footer-social-img">
+                </a>
+                <a href="#" class="social-circle-ico" title="Facebook">
+                    <img src="images/fc.png" alt="Facebook" class="footer-social-img">
+                </a>
+            </div>
+
+            <div class="footer-partner-buttons">
+                <a href="#" class="footer-btn-blue">Become a Partner</a>
+                <a href="#" class="footer-btn-outline">Для дилеров</a>
+            </div>
+
+            <div class="footer-payments-icons">
+                <img src="images/money.png" alt="Способы оплаты" class="footer-money-img">
+            </div>
+
+        </div>
+
+    </div>
+</footer>
+
+    </main>
+
+</body>
+</html>
